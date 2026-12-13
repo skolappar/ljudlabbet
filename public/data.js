@@ -63,7 +63,7 @@
       fraga:'Gör din ton lika mörk och lika stark som målet.',
       forklaring:'Låg frekvens ger en mörk ton och stor amplitud ger ett starkt ljud. Vågen ligger glest och är hög.' },
     { niva:3, refFrekvens:2, refStyrka:0, lasFrekvens:false, lasStyrka:false,
-      fraga:'Gör din ton lika hög som målet, men svagare.',
+      fraga:'Gör din ton lika hög och lika svag som målet.',
       forklaring:'En hög, svag ton: vågen ligger tätt mellan topparna men topparna är låga. Källan svänger snabbt men lite.' },
     { niva:3, refFrekvens:1, refStyrka:1, lasFrekvens:false, lasStyrka:false,
       fraga:'Ställ in din ton så att vågen ser ut precis som målets.',

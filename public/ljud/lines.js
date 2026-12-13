@@ -31,7 +31,7 @@ window.__ROST = {
  "Rätt! Ljus ton = hög frekvens, stark ton = stor amplitud. Båda syns i vågen: tätt mellan topparna och höga toppar.": "a312a2bf5c",
  "Gör din ton lika mörk och lika stark som målet.": "b6bdb7dc35",
  "Rätt! Låg frekvens ger en mörk ton och stor amplitud ger ett starkt ljud. Vågen ligger glest och är hög.": "9c7f37949a",
- "Gör din ton lika hög som målet, men svagare.": "f598b22cbc",
+ "Gör din ton lika hög och lika svag som målet.": "df36de45b6",
  "Rätt! En hög, svag ton: vågen ligger tätt mellan topparna men topparna är låga. Källan svänger snabbt men lite.": "42eb2914ca",
  "Ställ in din ton så att vågen ser ut precis som målets.": "8436f527fb",
  "Rätt! Samma tonhöjd och samma styrka ger en våg som liknar målets. Ljudet kan registreras och jämföras i ett oscilloskop.": "75099250fb",
